@@ -1,0 +1,9 @@
+Per-slot mean-rate difference (mean over ten seeds): min / max over the 60 slots
+  Proposed ($\alpha$=20) minus Nearest + BO: +1.08 / +9.24 Mbps; positive in 60/60 slots
+  Proposed ($\alpha$=20) minus Max C/N$_0$ + BO: -10.19 / -1.72 Mbps; positive in 0/60 slots
+  Proposed ($\alpha$=20) minus MVT + BO: +2.48 / +19.34 Mbps; positive in 60/60 slots
+  Proposed ($\alpha$=20) minus TEG-DP + BO: +2.48 / +11.32 Mbps; positive in 60/60 slots
+  Proposed ($\alpha$=35) minus Nearest + BO: -3.67 / +9.24 Mbps; positive in 20/60 slots
+  Proposed ($\alpha$=35) minus Max C/N$_0$ + BO: -14.23 / -1.72 Mbps; positive in 0/60 slots
+  Proposed ($\alpha$=35) minus MVT + BO: -1.83 / +19.34 Mbps; positive in 51/60 slots
+  Proposed ($\alpha$=35) minus TEG-DP + BO: -0.82 / +11.32 Mbps; positive in 56/60 slots

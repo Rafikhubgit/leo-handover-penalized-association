@@ -1,0 +1,196 @@
+Propagation backend: skyfield
+Real-geometry results (mean ± std over 10 seeds: 2026-2035)
+Start 2026-10-15T12:00:00+00:00, user disc 300 km around (36.45, 6.26), |U|=30, 3 beams/sat, 60 slots x 30 s, H=3
+
+== OneWeb: 648 satellites, mask 20.0 deg, mean visible per user 11.95
+
+Policy                        Rate            P5            HO        Sat-HO        Energy        Jain
+Nearest visible          112.6±0.6      88.3±2.1       1205±54        707±29     5.16±0.04 0.984±0.002
+Maximum C/N0             125.8±0.5     121.0±1.1        1671±9       1523±18     5.73±0.06 0.999±0.000
+Nearest + back-off        95.7±0.5      75.1±1.8       1205±54        707±29     2.83±0.02 0.984±0.002
+Max C/N0 + back-off      107.0±0.4     102.9±0.9        1671±9       1523±18     2.96±0.03 0.999±0.000
+MVT + back-off            92.7±0.5      88.2±1.3          98±2          98±2     3.09±0.04 0.999±0.000
+TEG-DP + back-off         92.9±0.3      86.0±1.7         158±4         158±4     3.06±0.02 0.998±0.001
+Proposed equal-share     112.1±0.7     105.3±1.5         144±4         144±4     5.71±0.07 0.999±0.000
+Proposed equal-share alpha=20     116.3±0.4     107.6±1.9         316±9        315±10     5.60±0.04 0.998±0.001
+alpha=0                  105.2±0.4      97.9±1.3       1637±12       1416±26     2.88±0.02 0.998±0.000
+alpha=2                  105.1±0.4      97.5±1.2       1392±24       1337±26     2.88±0.02 0.998±0.000
+alpha=4                  104.9±0.4      97.0±1.2       1248±29       1217±30     2.89±0.02 0.998±0.000
+alpha=10                 103.0±0.4      94.1±1.0         808±9         802±8     2.91±0.02 0.998±0.000
+alpha=20                  98.8±0.3      91.5±1.7         316±9        315±10     3.02±0.03 0.998±0.001
+alpha=25                  97.1±0.4      90.3±1.3        221±14        221±14     3.06±0.02 0.998±0.000
+alpha=30                  95.9±0.6      90.0±1.3         172±9         172±8     3.12±0.04 0.998±0.000
+alpha=35                  95.3±0.6      89.5±1.3         144±4         144±4     3.13±0.03 0.999±0.000
+alpha=40                  94.8±0.5      88.6±1.2         130±3         130±3     3.15±0.04 0.999±0.000
+alpha=45                  94.7±0.5      89.0±1.3         124±3         124±3     3.16±0.04 0.999±0.000
+alpha=50                  94.5±0.5      88.7±1.0         121±3         121±3     3.15±0.04 0.999±0.000
+alpha=60                  94.1±0.5      88.6±0.8         118±3         118±3     3.16±0.02 0.999±0.000
+alpha=75                  93.5±0.5      88.0±1.1         117±2         117±2     3.15±0.04 0.999±0.000
+alpha=100                 93.5±0.5      87.9±0.9         116±2         116±2     3.14±0.03 0.999±0.000
+Service-continuity metrics (mean ± std across seeds):
+Policy                      Avail.     Runs/user      Mean run       Max run      Reassoc.
+Nearest visible        0.995±0.003     0.22±0.10     1.46±0.45       2.3±1.5       5.9±3.1
+Maximum C/N0           0.998±0.001     0.14±0.08     1.00±0.00       1.0±0.0       4.0±2.4
+Nearest + back-off     0.995±0.003     0.22±0.10     1.46±0.45       2.3±1.5       5.9±3.1
+Max C/N0 + back-off    0.998±0.001     0.14±0.08     1.00±0.00       1.0±0.0       4.0±2.4
+MVT + back-off         0.999±0.001     0.06±0.05     0.75±0.54       0.8±0.6       1.8±1.5
+TEG-DP + back-off      0.999±0.001     0.04±0.03     1.00±0.67       1.0±0.7       1.1±0.9
+Proposed equal-share   0.999±0.001     0.07±0.06     0.70±0.48       0.7±0.5       2.0±1.7
+Proposed equal-share alpha=20   0.998±0.001     0.11±0.04     1.00±0.00       1.0±0.0       3.3±1.2
+alpha=0                0.997±0.002     0.14±0.08     1.10±0.15       1.4±0.5       4.2±2.5
+alpha=2                0.997±0.002     0.17±0.12     1.03±0.11       1.1±0.3       4.9±3.2
+alpha=4                0.997±0.001     0.16±0.08     1.00±0.00       1.0±0.0       4.3±2.3
+alpha=10               0.997±0.002     0.18±0.12     1.00±0.00       1.0±0.0       5.1±3.5
+alpha=20               0.998±0.001     0.11±0.04     1.00±0.00       1.0±0.0       3.3±1.2
+alpha=25               0.999±0.001     0.07±0.05     0.80±0.42       0.8±0.4       2.0±1.6
+alpha=30               0.999±0.001     0.07±0.08     0.60±0.52       0.6±0.5       2.2±2.3
+alpha=35               0.999±0.001     0.07±0.06     0.70±0.48       0.7±0.5       2.0±1.7
+alpha=40               0.999±0.001     0.07±0.05     0.80±0.42       0.8±0.4       2.0±1.6
+alpha=45               0.999±0.001     0.04±0.04     0.70±0.48       0.7±0.5       1.3±1.3
+alpha=50               0.999±0.001     0.07±0.09     0.80±0.42       0.8±0.4       2.0±2.6
+alpha=60               0.999±0.001     0.07±0.05     0.90±0.32       0.9±0.3       2.1±1.4
+alpha=75               0.999±0.001     0.07±0.07     0.80±0.42       0.8±0.4       2.1±2.1
+alpha=100              0.999±0.001     0.07±0.07     0.80±0.42       0.8±0.4       2.2±2.1
+
+Horizon sweep (H) at both reported penalty weights:
+  alpha=20:
+    H=1   rate 98.6±0.4  sat-HO 306±11  energy 3.04±0.03
+    H=3   rate 98.8±0.3  sat-HO 315±10  energy 3.02±0.03
+    H=5   rate 98.9±0.5  sat-HO 316±15  energy 3.03±0.02
+    H=10  rate 98.5±0.5  sat-HO 326±13  energy 3.03±0.02
+    paired H=3 minus H=1, rate: +0.17 [+0.07, +0.30]
+    paired H=3 minus H=1, Sat-HO: +9.10 [+2.50, +15.40]
+    paired H=5 minus H=1, rate: +0.24 [-0.04, +0.51]
+    paired H=5 minus H=1, Sat-HO: +10.00 [-2.40, +24.10]
+    paired H=10 minus H=1, rate: -0.13 [-0.45, +0.18]
+    paired H=10 minus H=1, Sat-HO: +19.70 [+9.60, +29.20]
+  alpha=35:
+    H=1   rate 94.4±0.6  sat-HO 140±3  energy 3.15±0.03
+    H=3   rate 95.3±0.6  sat-HO 144±4  energy 3.13±0.03
+    H=5   rate 95.8±0.7  sat-HO 148±6  energy 3.14±0.03
+    H=10  rate 96.3±0.4  sat-HO 148±4  energy 3.14±0.03
+    paired H=3 minus H=1, rate: +0.91 [+0.58, +1.23]
+    paired H=3 minus H=1, Sat-HO: +4.00 [+1.70, +6.50]
+    paired H=5 minus H=1, rate: +1.45 [+1.19, +1.71]
+    paired H=5 minus H=1, Sat-HO: +8.20 [+4.60, +12.40]
+    paired H=10 minus H=1, rate: +1.90 [+1.63, +2.18]
+    paired H=10 minus H=1, Sat-HO: +7.40 [+3.90, +10.80]
+
+Alpha selection (OneWeb, calibration seeds 2026-2030 only; rule defined after inspecting the sweep table and curve):
+TEG-DP + back-off calibration mean Sat-HO: 157.8
+  alpha=0    cal rate  105.08  cal Sat-HO  1426.6  feasible=False
+  alpha=2    cal rate  104.97  cal Sat-HO  1348.0  feasible=False
+  alpha=4    cal rate  104.73  cal Sat-HO  1228.0  feasible=False
+  alpha=10   cal rate  102.89  cal Sat-HO   805.6  feasible=False
+  alpha=20   cal rate   98.54  cal Sat-HO   316.8  feasible=False
+  alpha=25   cal rate   96.89  cal Sat-HO   214.4  feasible=False
+  alpha=30   cal rate   95.51  cal Sat-HO   175.2  feasible=False
+  alpha=35   cal rate   94.85  cal Sat-HO   145.4  feasible=True
+  alpha=40   cal rate   94.45  cal Sat-HO   130.8  feasible=True
+  alpha=45   cal rate   94.39  cal Sat-HO   126.8  feasible=True
+  alpha=50   cal rate   94.15  cal Sat-HO   122.8  feasible=True
+  alpha=60   cal rate   93.73  cal Sat-HO   118.2  feasible=True
+  alpha=75   cal rate   93.30  cal Sat-HO   116.8  feasible=True
+  alpha=100  cal rate   93.26  cal Sat-HO   116.8  feasible=True
+Selected alpha: 35
+Paired differences, Proposed alpha=35 minus matched-power baseline (seed-level bootstrap 95% CI):
+  vs Nearest + back-off, rate Mbps: -0.4233 [-0.7288, -0.0907]
+  vs Nearest + back-off, Sat-HO: -562.9000 [-580.5000, -545.8000]
+  vs Nearest + back-off, availability fraction: +0.0040 [+0.0026, +0.0056]
+  vs Max C/N0 + back-off, rate Mbps: -11.6906 [-12.0429, -11.3606]
+  vs Max C/N0 + back-off, Sat-HO: -1378.4000 [-1388.9000, -1367.9975]
+  vs Max C/N0 + back-off, availability fraction: +0.0012 [+0.0002, +0.0023]
+  vs MVT + back-off, rate Mbps: +2.5601 [+2.2434, +2.8875]
+  vs MVT + back-off, Sat-HO: +46.7000 [+44.2000, +49.1000]
+  vs MVT + back-off, availability fraction: -0.0001 [-0.0006, +0.0006]
+  vs TEG-DP + back-off, rate Mbps: +2.4056 [+2.1434, +2.6741]
+  vs TEG-DP + back-off, Sat-HO: -13.9000 [-15.7000, -12.2000]
+  vs TEG-DP + back-off, availability fraction: -0.0004 [-0.0011, +0.0002]
+Paired differences, Proposed alpha=20 minus matched-power baseline (seed-level bootstrap 95% CI):
+  vs Nearest + back-off, rate Mbps: +3.1235 [+2.8638, +3.4131]
+  vs Nearest + back-off, Sat-HO: -391.9000 [-411.6000, -373.7000]
+  vs Nearest + back-off, availability fraction: +0.0033 [+0.0018, +0.0049]
+  vs Max C/N0 + back-off, rate Mbps: -8.1438 [-8.4046, -7.8651]
+  vs Max C/N0 + back-off, Sat-HO: -1207.4000 [-1219.1000, -1195.9000]
+  vs Max C/N0 + back-off, availability fraction: +0.0004 [-0.0004, +0.0013]
+  vs MVT + back-off, rate Mbps: +6.1069 [+5.8458, +6.3927]
+  vs MVT + back-off, Sat-HO: +217.7000 [+212.6000, +223.5000]
+  vs MVT + back-off, availability fraction: -0.0008 [-0.0014, -0.0001]
+  vs TEG-DP + back-off, rate Mbps: +5.9524 [+5.7238, +6.1181]
+  vs TEG-DP + back-off, Sat-HO: +157.1000 [+150.2000, +164.9000]
+  vs TEG-DP + back-off, availability fraction: -0.0012 [-0.0016, -0.0008]
+
+== Iridium: 68 satellites, mask 8.2 deg, mean visible per user 1.23
+
+Policy                        Rate            P5            HO        Sat-HO        Energy        Jain
+Nearest visible           16.1±0.1       0.1±0.3          36±4           0±1     0.80±0.01 0.374±0.026
+Maximum C/N0              17.4±0.1       5.3±1.6          57±8           3±2     0.80±0.01 0.786±0.040
+Nearest + back-off        13.7±0.1       0.1±0.3          36±4           0±1     0.46±0.01 0.374±0.026
+Max C/N0 + back-off       14.8±0.1       4.5±1.4          57±8           3±2     0.45±0.01 0.786±0.040
+MVT + back-off            12.6±0.1       0.0±0.0           0±0           0±0     0.47±0.01 0.304±0.023
+TEG-DP + back-off         12.8±0.1       0.0±0.0           1±1           1±1     0.47±0.01 0.282±0.007
+Proposed equal-share      17.3±0.1       2.4±1.6           1±1           0±0     0.80±0.01 0.657±0.034
+Proposed equal-share alpha=20      17.3±0.1       2.4±1.6           1±1           0±0     0.80±0.01 0.657±0.034
+alpha=0                   14.7±0.1       1.9±1.2          69±9           1±1     0.45±0.01 0.625±0.033
+alpha=2                   14.7±0.1       1.9±1.2           9±3           1±1     0.45±0.01 0.635±0.034
+alpha=4                   14.7±0.1       2.1±1.4           6±2           1±1     0.45±0.01 0.643±0.038
+alpha=10                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.655±0.033
+alpha=20                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=25                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=30                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=35                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=40                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=45                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=50                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=60                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=75                  14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+alpha=100                 14.7±0.1       2.1±1.4           1±1           0±0     0.45±0.01 0.657±0.034
+Service-continuity metrics (mean ± std across seeds):
+Policy                      Avail.     Runs/user      Mean run       Max run      Reassoc.
+Nearest visible        0.153±0.003     2.41±0.08    21.07±0.77      60.0±0.0      26.4±1.9
+Maximum C/N0           0.153±0.003     7.00±0.28     7.26±0.28      51.4±6.0     130.5±6.9
+Nearest + back-off     0.153±0.003     2.41±0.08    21.07±0.77      60.0±0.0      26.4±1.9
+Max C/N0 + back-off    0.153±0.003     7.00±0.28     7.26±0.28      51.4±6.0     130.5±6.9
+MVT + back-off         0.152±0.003     1.56±0.05    32.63±1.04      60.0±0.0      10.1±1.0
+TEG-DP + back-off      0.152±0.003     1.61±0.05    31.56±1.03      60.0±0.0      12.1±0.7
+Proposed equal-share   0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+Proposed equal-share alpha=20   0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=0                0.153±0.003     5.97±0.27     8.53±0.38      57.9±3.4     104.3±5.4
+alpha=2                0.153±0.003     6.21±0.28     8.19±0.38      57.2±3.6     108.7±7.8
+alpha=4                0.153±0.003     6.36±0.36     8.01±0.46      57.0±4.0     110.4±9.2
+alpha=10               0.154±0.003     6.50±0.31     7.83±0.38      57.0±4.0     113.5±8.0
+alpha=20               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=25               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=30               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=35               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=40               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=45               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=50               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=60               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=75               0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+alpha=100              0.154±0.003     6.52±0.33     7.81±0.40      57.0±4.0     114.1±8.3
+
+Horizon sweep (H) at both reported penalty weights:
+  alpha=20:
+    H=1   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=3   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=5   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=10  rate 14.7±0.1  sat-HO 0±1  energy 0.45±0.01
+    paired H=3 minus H=1, rate: -0.01 [-0.02, +0.00]
+    paired H=3 minus H=1, Sat-HO: -0.10 [-0.40, +0.20]
+    paired H=5 minus H=1, rate: -0.00 [-0.01, +0.00]
+    paired H=5 minus H=1, Sat-HO: -0.10 [-0.40, +0.20]
+    paired H=10 minus H=1, rate: -0.01 [-0.03, -0.00]
+    paired H=10 minus H=1, Sat-HO: +0.00 [-0.40, +0.40]
+  alpha=35:
+    H=1   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=3   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=5   rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    H=10  rate 14.7±0.1  sat-HO 0±0  energy 0.45±0.01
+    paired H=3 minus H=1, rate: -0.01 [-0.02, +0.00]
+    paired H=3 minus H=1, Sat-HO: -0.10 [-0.40, +0.20]
+    paired H=5 minus H=1, rate: -0.00 [-0.01, +0.00]
+    paired H=5 minus H=1, Sat-HO: -0.10 [-0.40, +0.20]
+    paired H=10 minus H=1, rate: -0.01 [-0.02, -0.00]
+    paired H=10 minus H=1, Sat-HO: -0.10 [-0.40, +0.20]
+

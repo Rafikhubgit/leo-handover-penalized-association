@@ -1,0 +1,75 @@
+Penalty calibration and additional-date/site evaluation (Skyfield/SGP4)
+Selection criterion: largest calibration mean rate among alphas whose calibration mean Sat-HO is below that of TEG-DP+BO (defined after inspecting the sweep table and curve; not preregistered)
+Calibration TEG-DP+BO mean Sat-HO: 157.8
+Selected alpha: 35
+Earlier rule (rate >= Nearest+BO, ref 95.506 Mbps) alpha on the original grid: 20; on the finer grid it would give 30
+Calibration seeds: [2026, 2027, 2028, 2029, 2030]; evaluation seeds: [2031, 2032, 2033, 2034, 2035]
+Evaluation start: 2026-10-16T12:00:00+00:00; sites: ['Mila_next_day', 'Nairobi_heldout_region']
+Calibration means (rate, Sat-HO):
+  Nearest + BO: 95.51, 712.6
+  MVT + BO: 92.45, 96.8
+  TEG-DP + BO: 92.71, 157.8
+  alpha=0: 105.08, 1426.6
+  alpha=2: 104.97, 1348.0
+  alpha=4: 104.73, 1228.0
+  alpha=10: 102.89, 805.6
+  alpha=20: 98.54, 316.8
+  alpha=25: 96.89, 214.4
+  alpha=30: 95.51, 175.2
+  alpha=35: 94.85, 145.4
+  alpha=40: 94.45, 130.8
+  alpha=45: 94.39, 126.8
+  alpha=50: 94.15, 122.8
+  alpha=60: 93.73, 118.2
+  alpha=75: 93.30, 116.8
+  alpha=100: 93.26, 116.8
+All statistics below are mean ± sample SD across five seeds.
+
+=== OneWeb ===
+-- Mila_next_day --
+Nearest + BO: rate 96.88±0.40 Mbps; Sat-HO 721.2±21.9; availability 100.0±0.0%; P5 78.92±0.96 Mbps
+Max C/N0 + BO: rate 108.10±0.34 Mbps; Sat-HO 1521.0±24.4; availability 100.0±0.0%; P5 104.42±0.70 Mbps
+MVT + BO: rate 92.82±0.34 Mbps; Sat-HO 92.0±1.0; availability 100.0±0.0%; P5 88.41±1.29 Mbps
+TEG-DP + BO: rate 93.94±0.34 Mbps; Sat-HO 140.4±5.3; availability 100.0±0.0%; P5 87.92±0.76 Mbps
+Proposed alpha=20: rate 100.04±0.23 Mbps; Sat-HO 315.2±23.4; availability 100.0±0.0%; P5 93.59±0.66 Mbps
+Proposed alpha=35: rate 95.84±0.51 Mbps; Sat-HO 133.6±5.2; availability 100.0±0.0%; P5 91.12±0.62 Mbps
+Paired Proposed−TEG-DP+BO: rate +1.90 Mbps [+1.43, +2.36]; Sat-HO -6.8 [-13.2, -2.2]
+Paired alpha=20 minus nearest_bo: rate +3.16 [+2.88, +3.44]; Sat-HO -406.0 [-426.0, -383.6]
+Paired alpha=20 minus teg_dp_bo: rate +6.10 [+5.73, +6.46]; Sat-HO +174.8 [+153.6, +194.6]
+Paired Proposed−Nearest+BO: rate -1.04 Mbps [-1.27, -0.73]; Sat-HO -587.6 [-601.2, -573.2]; availability +0.04 pp [+0.02, +0.06]
+-- Nairobi_heldout_region --
+Nearest + BO: rate 89.12±0.52 Mbps; Sat-HO 636.4±30.4; availability 96.1±0.1%; P5 59.95±2.92 Mbps
+Max C/N0 + BO: rate 99.38±0.34 Mbps; Sat-HO 1413.8±21.2; availability 97.0±0.1%; P5 91.50±0.83 Mbps
+MVT + BO: rate 86.74±0.20 Mbps; Sat-HO 75.6±3.8; availability 97.1±0.1%; P5 78.04±1.35 Mbps
+TEG-DP + BO: rate 86.59±0.08 Mbps; Sat-HO 120.4±6.1; availability 96.5±0.1%; P5 72.06±1.55 Mbps
+Proposed alpha=20: rate 92.39±0.16 Mbps; Sat-HO 289.2±22.7; availability 97.5±0.2%; P5 84.20±0.63 Mbps
+Proposed alpha=35: rate 89.34±0.36 Mbps; Sat-HO 121.8±6.3; availability 97.4±0.2%; P5 82.30±1.40 Mbps
+Paired Proposed−TEG-DP+BO: rate +2.74 Mbps [+2.55, +3.05]; Sat-HO +1.4 [-5.2, +7.8]
+Paired alpha=20 minus nearest_bo: rate +3.27 [+3.01, +3.70]; Sat-HO -347.2 [-362.2, -328.0]
+Paired alpha=20 minus teg_dp_bo: rate +5.79 [+5.67, +5.98]; Sat-HO +168.8 [+149.0, +185.4]
+Paired Proposed−Nearest+BO: rate +0.22 Mbps [-0.26, +0.71]; Sat-HO -514.6 [-532.6, -491.0]; availability +1.31 pp [+1.13, +1.49]
+
+=== Iridium ===
+-- Mila_next_day --
+Nearest + BO: rate 14.01±0.17 Mbps; Sat-HO 0.4±0.5; availability 15.5±0.1%; P5 0.38±0.84 Mbps
+Max C/N0 + BO: rate 15.21±0.08 Mbps; Sat-HO 3.8±1.9; availability 15.5±0.1%; P5 5.69±1.11 Mbps
+MVT + BO: rate 12.93±0.10 Mbps; Sat-HO 0.6±0.5; availability 15.5±0.1%; P5 0.00±0.00 Mbps
+TEG-DP + BO: rate 12.98±0.12 Mbps; Sat-HO 2.0±0.7; availability 15.4±0.1%; P5 0.00±0.00 Mbps
+Proposed alpha=20: rate 15.09±0.07 Mbps; Sat-HO 0.2±0.4; availability 15.5±0.1%; P5 3.37±0.89 Mbps
+Proposed alpha=35: rate 15.09±0.07 Mbps; Sat-HO 0.2±0.4; availability 15.5±0.1%; P5 3.37±0.89 Mbps
+Paired Proposed−TEG-DP+BO: rate +2.12 Mbps [+2.07, +2.18]; Sat-HO -1.8 [-2.4, -1.2]
+Paired alpha=20 minus nearest_bo: rate +1.08 [+0.98, +1.17]; Sat-HO -0.2 [-0.6, +0.0]
+Paired alpha=20 minus teg_dp_bo: rate +2.12 [+2.07, +2.18]; Sat-HO -1.8 [-2.4, -1.2]
+Paired Proposed−Nearest+BO: rate +1.08 Mbps [+0.98, +1.17]; Sat-HO -0.2 [-0.6, +0.0]; availability +0.00 pp [+0.00, +0.00]
+-- Nairobi_heldout_region --
+Nearest + BO: rate 11.71±0.18 Mbps; Sat-HO 0.0±0.0; availability 12.7±0.1%; P5 0.00±0.00 Mbps
+Max C/N0 + BO: rate 12.78±0.15 Mbps; Sat-HO 0.6±0.5; availability 12.7±0.1%; P5 0.00±0.00 Mbps
+MVT + BO: rate 11.03±0.10 Mbps; Sat-HO 0.0±0.0; availability 12.6±0.1%; P5 0.00±0.00 Mbps
+TEG-DP + BO: rate 10.84±0.23 Mbps; Sat-HO 1.8±0.8; availability 12.6±0.1%; P5 0.00±0.00 Mbps
+Proposed alpha=20: rate 12.64±0.16 Mbps; Sat-HO 0.0±0.0; availability 12.7±0.1%; P5 0.00±0.00 Mbps
+Proposed alpha=35: rate 12.64±0.16 Mbps; Sat-HO 0.0±0.0; availability 12.7±0.1%; P5 0.00±0.00 Mbps
+Paired Proposed−TEG-DP+BO: rate +1.80 Mbps [+1.70, +1.91]; Sat-HO -1.8 [-2.4, -1.2]
+Paired alpha=20 minus nearest_bo: rate +0.93 [+0.88, +0.97]; Sat-HO +0.0 [+0.0, +0.0]
+Paired alpha=20 minus teg_dp_bo: rate +1.80 [+1.70, +1.91]; Sat-HO -1.8 [-2.4, -1.2]
+Paired Proposed−Nearest+BO: rate +0.93 Mbps [+0.88, +0.97]; Sat-HO +0.0 [+0.0, +0.0]; availability +0.00 pp [+0.00, +0.00]
+

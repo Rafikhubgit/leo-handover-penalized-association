@@ -1,0 +1,31 @@
+Reproducible LEO handover simulation — results summary
+Seed = 2026, |U|=30, |S|=30, beams/sat=3, slots=60 (30 s each), BW=20 MHz
+
+Table 2 — main comparison (alpha=4, H=3):
+Policy                  Rate(Mbps)    P5(Mbps)  HO count  Sat-HO  Energy(kWh)    Jain
+Nearest visible             191.36      178.93      1063     590        9.167   0.997
+Maximum C/N0                195.63      185.86      1318     960        9.225   0.999
+Proposed, alpha=4           165.22      154.87       730     672        3.299   0.998
+
+Alpha sweep (H=3): alpha, mean_rate_Mbps, handovers, energy_kWh, jain
+  alpha=0    rate= 164.78  HO= 1169  energy= 3.265  jain=0.998
+  alpha=1    rate= 164.90  HO=  803  energy= 3.273  jain=0.998
+  alpha=2    rate= 165.05  HO=  772  energy= 3.279  jain=0.998
+  alpha=4    rate= 165.22  HO=  730  energy= 3.299  jain=0.998
+  alpha=8    rate= 165.37  HO=  638  energy= 3.321  jain=0.998
+
+Horizon sweep (alpha=4): H, mean_rate_Mbps, handovers, energy_kWh
+  H=1   rate= 165.81  HO=  727  energy= 3.319
+  H=3   rate= 165.22  HO=  730  energy= 3.299
+  H=5   rate= 164.11  HO=  735  energy= 3.305
+  H=10  rate= 157.46  HO=  751  energy= 3.470
+
+Heuristic runtime scaling (greedy scoring, NOT a MICP solve):
+  |U|=|S|=10   runtime/slot=  1.049 ms
+  |U|=|S|=20   runtime/slot=  2.390 ms
+  |U|=|S|=30   runtime/slot=  4.275 ms
+  |U|=|S|=50   runtime/slot= 10.144 ms
+  |U|=|S|=75   runtime/slot= 21.491 ms
+  |U|=|S|=100  runtime/slot= 36.049 ms
+  |U|=|S|=150  runtime/slot= 88.775 ms
+  |U|=|S|=200  runtime/slot=144.554 ms
