@@ -5,8 +5,22 @@ Code, input data and reference results accompanying the article
 > **Handover-Penalized Satellite Association with Power Back-Off: A Simulation
 > Study Using OneWeb and Iridium TLE Geometry**
 > Rafik Bouhennache, Faculty of Science and Technology, Abdelhafid Boussouf University, Mila, Algeria (manuscript submitted to the *International
-> Journal of Satellite Communications and Networking*; add the article
-> reference here once available).
+> Journal of Satellite Communications and Networking*; 
+> ## Citation
+
+If you use this code or the associated results, please cite the software and the accompanying paper (when available):
+
+**Software**
+```bibtex
+@software{bouhennache_leo_handover_2026,
+  author       = {Bouhennache, Rafik},
+  title        = {Handover-Penalized Satellite Association with Power Back-Off},
+  version      = {1.1.0},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25532672},
+  url          = {https://doi.org/10.5281/zenodo.25532672}
+}
 
 Archived version: **https://doi.org/10.5281/zenodo.25532672**.
 
