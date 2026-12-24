@@ -11,7 +11,8 @@ version: "1.0.0"
 date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/Rafikhubgit/leo-handover-penalized-association.git"
- "https://doi.org/10.5281/zenodo.25532672"
+doi: "10.5281/zenodo.25532672"
+url: "https://doi.org/10.5281/zenodo.25532672"
 keywords:
   - LEO satellite networks
   - handover
