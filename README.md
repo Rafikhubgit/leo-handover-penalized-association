@@ -8,7 +8,7 @@ Code, input data and reference results accompanying the article
 > Journal of Satellite Communications and Networking*; add the article
 > reference here once available).
 
-Archived version: **[add the Zenodo DOI here, e.g. 10.5281/zenodo.XXXXXXX]**.
+Archived version: **https://doi.org/10.5281/zenodo.25532672**.
 
 The simulations compare a handover-penalized greedy user-satellite association
 rule with a power back-off against nearest-visible, maximum-C/N0 and two
